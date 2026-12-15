@@ -1,11 +1,11 @@
 :root {
-    --primary-color: #f395ff;     
-    --primary-hover: #f395ff;
-    --bg-color: #f8fafc;          /* pour le fond */
-    --card-bg: #ffffff;           /*  les blocs */
-    --text-main: #1b111c;         /* le texte */
-    --text-muted: #f395ff;
-    --border-color: #e2e8f0;
+    --primary-color: #55708e;     
+    --primary-hover: #64313e;
+    --bg-color: #f2ede6;          /* pour le fond */
+    --card-bg: #55708e;           /*  les blocs */
+    --text-main: #64313e;         /* le texte */
+    --text-muted: #64313e;
+    --border-color: #55708e;
 }
 
 
@@ -27,8 +27,8 @@ body {
 }
 
 header {
-    background: linear-gradient(135deg, #1e3a8a 0%, var(--primary-color) 100%);
-    color: #ffffff;
+    background: linear-gradient(135deg, #c1dbe8 0%, var(--primary-color) 100%);
+    color: #55708e;
     padding-bottom: 3rem;
     text-align: center;
 }
@@ -43,7 +43,7 @@ nav {
 }
 
 nav a {
-    color: #ffffff;
+    color: #c1dbe8;
     text-decoration: none;
     font-weight: 500;
     transition: opacity 0.2s;
@@ -159,7 +159,7 @@ iframe {
 .btn {
     display: inline-block;
     background-color: var(--primary-color);
-    color: #ffffff;
+    color: #c1dbe8;
     padding: 0.7rem 1.4rem;
     border-radius: 6px;
     text-decoration: none;
